@@ -156,7 +156,7 @@ CROSS_COLOR = (45, 45, 45)
 
 <h2>👨‍💻 Author</h2>
 <p>Aditya Yawalkar<br>
-GitHub: <a href="#">@adityayawalkar-personal</a></p>
+GitHub: <a href="https://github.com/adityayawalkar-personal">@adityayawalkar-personal</a></p>
 
 <h2>Acknowledgments</h2>
 <ul>
