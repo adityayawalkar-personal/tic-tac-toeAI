@@ -8,25 +8,21 @@
 <img src="https://img.shields.io/badge/license-MIT-green.svg">
 </p>
 
-<h2>📋 Table of Contents</h2>
+<h2>Table of Contents</h2>
 <ul>
 <li><a href="#overview">Overview</a></li>
 <li><a href="#features">Features</a></li>
-<li><a href="#screenshots">Screenshots</a></li>
-<li><a href="#installation">Installation</a></li>
 <li><a href="#how-to-play">How to Play</a></li>
 <li><a href="#ai-implementation">AI Implementation</a></li>
 <li><a href="#game-modes">Game Modes</a></li>
 <li><a href="#controls">Controls</a></li>
 <li><a href="#customization">Customization</a></li>
 <li><a href="#technical-details">Technical Details</a></li>
-<li><a href="#project-structure">Project Structure</a></li>
 <li><a href="#future-enhancements">Future Enhancements</a></li>
-<li><a href="#contributing">Contributing</a></li>
 <li><a href="#license">License</a></li>
 </ul>
 
-<h2 id="overview">🎯 Overview</h2>
+<h2 id="overview">Overview</h2>
 <p>This is a feature-rich Tic Tac Toe game that goes beyond the classic 3x3 board. Challenge yourself against an AI opponent that uses the Minimax algorithm to make optimal moves. The game features a modern, clean UI with smooth animations and multiple board sizes.</p>
 
 <h3>Why This Game Stands Out</h3>
@@ -39,7 +35,7 @@
 <li><strong>Optimized Performance</strong></li>
 </ul>
 
-<h2 id="features">✨ Features</h2>
+<h2 id="features">Features</h2>
 
 <h3>Core Features</h3>
 <ul>
@@ -60,25 +56,7 @@
 <li>Advanced restart options</li>
 </ul>
 
-<h2 id="screenshots">📸 Screenshots</h2>
-<p>Add screenshots here.</p>
-
-<h2 id="installation">📥 Installation</h2>
-
-<h3>Step 1: Clone Repo</h3>
-<pre><code>git clone https://github.com/yourusername/tictactoe-ai-game.git
-cd tictactoe-ai-game
-</code></pre>
-
-<h3>Step 2: Install Dependencies</h3>
-<pre><code>pip install -r requirements.txt
-</code></pre>
-
-<h3>Step 3: Run the Game</h3>
-<pre><code>python tictactoe_ai.py
-</code></pre>
-
-<h2 id="how-to-play">🎮 How to Play</h2>
+<h2 id="how-to-play"> How to Play</h2>
 <ol>
 <li>Choose your side (X or O)</li>
 <li>Select board size</li>
@@ -161,67 +139,35 @@ CROSS_COLOR = (45, 45, 45)
  └── Rendering
 </code></pre>
 
-<h3>Performance</h3>
-<ul>
-<li>3x3 → ~5478 states</li>
-<li>4x4 → ~4000 states</li>
-<li>5x5 → 625 states</li>
-</ul>
-
-<h2 id="project-structure">📁 Project Structure</h2>
-
-<pre><code>tictactoe-ai-game/
-├── tictactoe_ai.py
-├── requirements.txt
-├── README.md
-├── LICENSE
-├── screenshots/
-├── assets/
-└── docs/
-</code></pre>
-
 <h2 id="future-enhancements">🚀 Future Enhancements</h2>
 <ul>
 <li>Sound effects</li>
 <li>Multiplayer mode</li>
 <li>Online mode</li>
-<li>Undo feature</li>
 <li>Statistics</li>
 <li>Themes</li>
 <li>Tutorial mode</li>
 <li>AI vs AI</li>
-<li>Mobile version</li>
+<li>Mobile and PC versions</li>
 </ul>
-
-<h2 id="contributing">🤝 Contributing</h2>
-<p>Contributions welcome!</p>
-
-<ol>
-<li>Fork repo</li>
-<li>Create feature branch</li>
-<li>Submit pull request</li>
-</ol>
 
 <h2 id="license">📝 License</h2>
 <p>MIT License</p>
 
 <h2>👨‍💻 Author</h2>
-<p>Your Name<br>
-GitHub: <a href="#">@yourusername</a></p>
+<p>Aditya Yawalkar<br>
+GitHub: <a href="#">@adityayawalkar-personal</a></p>
 
-<h2>🙏 Acknowledgments</h2>
+<h2>Acknowledgments</h2>
 <ul>
 <li>Pygame Community</li>
 <li>Minimax Algorithm</li>
 <li>Alpha-Beta Pruning</li>
 </ul>
 
-<h2>📚 Learning Resources</h2>
+<h2>Learning Resources</h2>
 <ul>
 <li>Pygame documentation</li>
 <li>Minimax tutorials</li>
 </ul>
 
-<hr>
-<p><strong>⭐ If you found this project helpful, please give it a star!</strong></p>
-<p><strong>Made with ❤️ and ☕ by Your Name</strong></p>
