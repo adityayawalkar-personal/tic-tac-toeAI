@@ -1,0 +1,14 @@
+# Tic Tac Toe AI Game - Python Dependencies
+
+# Main game engine
+pygame>=2.0.0
+
+# Note: The following are built-in Python modules (no installation needed):
+# - sys
+# - random
+# - copy
+
+# Optional development dependencies
+# pytest>=7.0.0        # For unit testing (uncomment if developing)
+# flake8>=5.0.0        # For code linting (uncomment if developing)
+# black>=22.0.0        # For code formatting (uncomment if developing)
